@@ -39,19 +39,19 @@ const Contact: React.FC = () => {
     {
       icon: <Mail className="h-6 w-6" />,
       title: 'Email',
-      value: 'neerajarod@gmail.com',
-      href: 'neerajarod@gmail.com'
+      value: 'naveenchoudhary1304@gmail.com',
+      href: 'naveenchoudhary1304@@gmail.com'
     },
     {
       icon: <Phone className="h-6 w-6" />,
       title: 'Phone',
-      value: '+91 7878539633',
-      href: 'tel:+91 7878539633'
+      value: '+91 9928607968',
+      href: 'tel:+91 9928607968'
     },
     {
       icon: <MapPin className="h-6 w-6" />,
       title: 'Location',
-      value: 'Jodhpur Raj, IND',
+      value: 'Alwar Raj, IND',
       href: 'https://maps.app.goo.gl/JhR8VrCoLTH8tkHS8'
     }
   ];
@@ -60,21 +60,16 @@ const Contact: React.FC = () => {
     {
       icon: <Github className="h-6 w-6" />,
       name: 'GitHub',
-      href: 'https://github.com/Neerajkumhar',
+      href: 'https://github.com/Naveen-dahiya',
       color: 'hover:text-gray-900 dark:hover:text-white'
     },
     {
       icon: <Linkedin className="h-6 w-6" />,
       name: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/neeraj-kumhar/',
+      href: 'https://www.linkedin.com/in/naveen-dahiya/',
       color: 'hover:text-blue-600'
     },
-    {
-      icon: <Twitter className="h-6 w-6" />,
-      name: 'Twitter',
-      href: 'https://x.com/NEERAJ_AROD_',
-      color: 'hover:text-blue-400'
-    }
+    
   ];
 
   return (

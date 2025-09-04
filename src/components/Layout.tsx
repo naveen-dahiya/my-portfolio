@@ -48,7 +48,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
               className="flex items-center space-x-2 text-xl font-bold text-gray-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
             >
               <Code2 className="h-8 w-8" />
-              <span>Neeraj Kumhar</span>
+              <span>Naveen Choudhary</span>
             </Link>
 
             {/* Desktop Navigation */}
@@ -130,10 +130,10 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex items-center space-x-2 mb-4 md:mb-0">
               <Code2 className="h-6 w-6 text-primary-600 dark:text-primary-400" />
-              <span className="text-gray-900 dark:text-white font-semibold">Neeraj Kumhar</span>
+              <span className="text-gray-900 dark:text-white font-semibold">Naveen choudhary</span>
             </div>
             <p className="text-gray-600 dark:text-gray-400 text-sm">
-              © 2025 Neeraj Kumhar. All rights reserved.
+              © 2025 Naveen Choudhary. All rights reserved.
             </p>
           </div>
         </div>

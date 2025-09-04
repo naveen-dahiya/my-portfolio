@@ -5,15 +5,15 @@ const About: React.FC = () => {
   const skills = {
     'Frontend': {
       icon: <Palette className="h-6 w-6" />,
-      items: ['React', 'Vue.js', 'TypeScript', 'Next.js', 'Tailwind CSS', 'SASS/SCSS', 'Webpack', 'Vite']
+      items: ['React',  'TypeScript', 'Next.js', 'Tailwind CSS', 'Vite']
     },
     'Backend': {
       icon: <Database className="h-6 w-6" />,
-      items: ['Node.js', 'Express.js', 'Python', 'Django', 'PostgreSQL', 'MongoDB', 'Redis', 'GraphQL']
+      items: ['Node.js', 'Express.js', 'Python', 'Django', 'MongoDB', 'postgreSQL']
     },
     'Tools & DevOps': {
       icon: <Code2 className="h-6 w-6" />,
-      items: ['Git', 'Docker', 'AWS', 'Vercel', 'Jest', 'Cypress', 'CI/CD', 'Linux']
+      items: ['Git']
     }
   };
 
@@ -52,16 +52,16 @@ const About: React.FC = () => {
                 About <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-accent-600">Me</span>
               </h1>
               <p className="text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed">
-                I'm a passionate full-stack developer with over 5 years of experience creating digital experiences that make a difference. I believe in writing clean, maintainable code and building products that users love.
+                I'm a passionate full-stack developer with over 1 years of experience creating digital experiences that make a difference. I believe in writing clean, maintainable code and building products that users love.
               </p>
               <div className="flex flex-wrap gap-4 mb-8">
                 <div className="flex items-center space-x-2 text-gray-600 dark:text-gray-300">
                   <MapPin className="h-4 w-4" />
-                  <span>Jodhpur Rajasthan, IND</span>
+                  <span>Alwar Rajasthan, IND</span>
                 </div>
                 <div className="flex items-center space-x-2 text-gray-600 dark:text-gray-300">
                   <Calendar className="h-4 w-4" />
-                  <span>5+ Years Experience</span>
+                  <span>1+ Years Experience</span>
                 </div>
                 <div className="flex items-center space-x-2 text-gray-600 dark:text-gray-300">
                   <Heart className="h-4 w-4" />
@@ -71,6 +71,8 @@ const About: React.FC = () => {
               <a
                 href="/img/resume.pdf"
                 download
+                target='blank'
+                rel="noopener noreferrer"
                 className="inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors"
               >
                 <Download className="mr-2 h-4 w-4" />
@@ -88,7 +90,7 @@ const About: React.FC = () => {
                   <div className="flex items-center space-x-2">
                     <Award className="h-8 w-8 text-primary-600 dark:text-primary-400" />
                     <div>
-                      <div className="font-bold text-gray-900 dark:text-white">50+</div>
+                      <div className="font-bold text-gray-900 dark:text-white">5+</div>
                       <div className="text-sm text-gray-600 dark:text-gray-300">Projects</div>
                     </div>
                   </div>
@@ -142,59 +144,7 @@ const About: React.FC = () => {
         </div>
       </section>
 
-      {/* Experience Section */}
-      <section className="py-20 bg-gray-50 dark:bg-gray-800">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
-              Professional Experience
-            </h2>
-            <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-              My journey in web development has been filled with exciting challenges and continuous learning
-            </p>
-          </div>
-
-          <div className="space-y-8">
-            {experience.map((job, index) => (
-              <div
-                key={index}
-                className="bg-white dark:bg-gray-900 p-8 rounded-xl shadow-lg animate-slide-up"
-                style={{ animationDelay: `${index * 150}ms` }}
-              >
-                <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                  <div>
-                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-1">
-                      {job.title}
-                    </h3>
-                    <p className="text-primary-600 dark:text-primary-400 font-semibold">
-                      {job.company}
-                    </p>
-                  </div>
-                  <div className="mt-2 md:mt-0">
-                    <span className="px-4 py-2 bg-primary-100 dark:bg-primary-900/30 text-primary-600 dark:text-primary-400 rounded-full text-sm font-medium">
-                      {job.period}
-                    </span>
-                  </div>
-                </div>
-                <p className="text-gray-600 dark:text-gray-300 mb-6">
-                  {job.description}
-                </p>
-                <div className="space-y-2">
-                  <h4 className="text-lg font-semibold text-gray-900 dark:text-white">
-                    Key Achievements:
-                  </h4>
-                  <ul className="list-disc list-inside space-y-1 text-gray-600 dark:text-gray-300">
-                    {job.achievements.map((achievement, i) => (
-                      <li key={i}>{achievement}</li>
-                    ))}
-                  </ul>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
+      
       {/* Personal Section */}
       <section className="py-20 bg-white dark:bg-gray-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
